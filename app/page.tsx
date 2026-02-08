@@ -167,7 +167,7 @@ export default function Home() {
 
             <div className="relative h-[400px] rounded-2xl overflow-hidden shadow-xl border-4 border-primary">
               <Image 
-                src="/images/claw-machine.jpg"
+                src="/images/our-solution.png"
                 alt="Food inventory management"
                 fill
                 className="object-cover"
@@ -522,7 +522,6 @@ export default function Home() {
                 <li><a href="#problem" className="hover:text-white transition-colors">Problem</a></li>
                 <li><a href="#solution" className="hover:text-white transition-colors">Solution</a></li>
                 <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
-                <li><a href="#partners" className="hover:text-white transition-colors">Impact</a></li>
               </ul>
             </div>
 
